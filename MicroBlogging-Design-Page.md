@@ -1,3 +1,12 @@
+# Architectural Decisions
+
+This will be a very simple service it's just some Prof of Concepts, not a production-ready service.
+* Back-end implemented with Quarkus.io
+* Database Postgres with JPA
+* Angular SPA communicating through API REST
+
+In the second phase, we will integrate with [ActivityPub Protocol](https://www.w3.org/TR/activitypub/).
+
 # Data Desing
 
 This design does not represent any database modelling.
