@@ -1,0 +1,1 @@
+The UI for MicroBlogging should focus on content.
